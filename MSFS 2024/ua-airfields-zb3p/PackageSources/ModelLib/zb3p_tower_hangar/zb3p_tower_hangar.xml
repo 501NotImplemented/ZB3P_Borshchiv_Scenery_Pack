@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo version="1.1" guid="{0434a08c-9bbc-5f59-af43-d475a6240f2b}">
+	<LODS>
+		<LOD minSize="10" modelFile="zb3p_tower_hangar_LOD0.gltf"/>
+		<LOD minSize="4" modelFile="zb3p_tower_hangar_LOD1.gltf"/>
+		<LOD minSize="1" modelFile="zb3p_tower_hangar_LOD2.gltf"/>
+		<LOD minSize="0" modelFile="zb3p_tower_hangar_LOD3.gltf"/>
+	</LODS>
+</ModelInfo>
